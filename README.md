@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hey there, I'm RebeccaCantu1988
 
-<!--
-**RebeccaCantu1988/RebeccaCantu1988** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend developer. Keep it simple.
 
-Here are some ideas to get you started:
+> Yo! Backend engineer — Swift 🌱
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tech I use:** `TypeScript & Node.js` · `Java & Kotlin` · `Haskell` · `C#` · `Julia` · `Python & PyTorch`
+
+### Spoken languages
+
+- Lithuanian & Latvian speaker
+
+### About me
+
+- 🌱 Learning Indonesian and Arabic
+- 💬 Ask me about CLI design
+- 🎯 Interested in clean code and databases
+- 🔭 Currently building a browser extension
+
+### Curious about
+
+- clean code
+- databases
+
+### Beyond code
+
+- Enjoys trail running
+- Happiest with a coffee and a blank page
+
+### Right now
+
+- 📍 Around Canberra Australia
+- 📚 Learning TypeScript and Elixir
